@@ -13,7 +13,7 @@ pyproj>=3.6.0
 # add it here in one of the following forms:
 
 # 1) If it's on PyPI:
-# wapordl>=0.1.0
+wapordl>=0.1.0
 
 # 2) If it's on GitHub:
 # wapordl @ git+https://github.com/<your-username>/<your-wapordl-repo>.git
